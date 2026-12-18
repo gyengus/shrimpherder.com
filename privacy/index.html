@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Privacy Policy for The Saucy Shrimpherder (shrimpherder.com) – analytics consent, cookies, and how to contact us.">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="canonical" href="https://shrimpherder.com/privacy/">
+    <title>Privacy Policy – The Saucy Shrimpherder</title>
+    <style>
+        :root {
+            --bg-void: #000000;
+            --neon-cyan: #5be7ff;
+            --neon-cyan-glow: rgba(91, 231, 255, 0.45);
+            --neon-orange: #ff7b36;
+            --neon-orange-glow: rgba(255, 123, 54, 0.25);
+            --text-cream: #fff8f0;
+            --text-muted: rgba(255, 248, 240, 0.78);
+            --text-subtle: rgba(255, 248, 240, 0.56);
+            --surface-pill: rgba(11, 28, 36, 0.78);
+            --surface-pill-hover: rgba(16, 44, 56, 0.94);
+            --surface-card: rgba(11, 28, 36, 0.45);
+            --border-subtle: rgba(91, 231, 255, 0.22);
+            --border-input: rgba(255, 248, 240, 0.2);
+            --status-success: #5be7ff;
+            --status-error: #ff7b36;
+        }
+
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            background-color: var(--bg-void);
+            color: var(--text-cream);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-void);
+            color: var(--text-cream);
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0.75rem;
+            z-index: 100;
+            padding: 0.625rem 1rem;
+            border-radius: 9999px;
+            background-color: var(--surface-pill-hover);
+            border: 1.5px solid var(--neon-cyan);
+            color: var(--text-cream);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            left: 1rem;
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 2px;
+        }
+
+        .page-shell {
+            width: 100%;
+            max-width: 46rem;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 5rem;
+            flex: 1;
+        }
+
+        .site-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid rgba(91, 231, 255, 0.16);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--neon-cyan);
+            font-size: 0.875rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            transition: color 0.2s ease, text-shadow 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--text-cream);
+            text-shadow: 0 0 10px var(--neon-cyan-glow);
+        }
+
+        .back-link:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 4px;
+            border-radius: 4px;
+        }
+
+        .brand-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-subtle);
+        }
+
+        .doc-title {
+            font-size: clamp(1.75rem, 4vw, 2.35rem);
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+            color: var(--text-cream);
+            margin-bottom: 0.5rem;
+        }
+
+        .doc-meta {
+            font-size: 0.875rem;
+            color: var(--text-subtle);
+            margin-bottom: 2.25rem;
+        }
+
+        .policy-section {
+            margin-bottom: 2.25rem;
+        }
+
+        .policy-section h2 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--neon-cyan);
+            letter-spacing: 0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .policy-section p {
+            color: var(--text-muted);
+            margin-bottom: 0.875rem;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section ul {
+            margin: 0.5rem 0 0.875rem 1.25rem;
+            color: var(--text-muted);
+        }
+
+        .policy-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .policy-section strong {
+            color: var(--text-cream);
+            font-weight: 600;
+        }
+
+        .policy-section code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.875em;
+            padding: 0.125rem 0.375rem;
+            border-radius: 4px;
+            background-color: rgba(91, 231, 255, 0.08);
+            border: 1px solid rgba(91, 231, 255, 0.18);
+            color: var(--text-cream);
+        }
+
+        .inline-link {
+            color: var(--neon-cyan);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            transition: color 0.2s ease, text-shadow 0.2s ease;
+        }
+
+        .inline-link:hover {
+            color: var(--text-cream);
+            text-shadow: 0 0 8px var(--neon-cyan-glow);
+        }
+
+        .inline-link:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+
+        .consent-card {
+            margin-top: 1rem;
+            padding: 1.125rem 1.25rem;
+            border-radius: 1rem;
+            background-color: var(--surface-card);
+            border: 1px solid var(--border-subtle);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .consent-card__status {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .consent-card__status strong {
+            color: var(--text-cream);
+        }
+
+        .consent-card__actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .contact-card {
+            margin-top: 1rem;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            background-color: var(--surface-card);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.375rem;
+            margin-bottom: 1rem;
+        }
+
+        .form-grid .form-field {
+            margin-bottom: 0;
+        }
+
+        .form-field label {
+            font-size: 0.8125rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--text-cream);
+        }
+
+        .form-field input,
+        .form-field textarea {
+            width: 100%;
+            padding: 0.75rem 0.875rem;
+            border-radius: 0.625rem;
+            border: 1px solid var(--border-input);
+            background-color: rgba(0, 0, 0, 0.55);
+            color: var(--text-cream);
+            font-family: inherit;
+            font-size: 0.9375rem;
+            line-height: 1.5;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .form-field textarea {
+            min-height: 7.5rem;
+            resize: vertical;
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: rgba(255, 248, 240, 0.35);
+        }
+
+        .form-field input:focus,
+        .form-field textarea:focus {
+            outline: none;
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 0 3px rgba(91, 231, 255, 0.2);
+        }
+
+        .form-field input:focus-visible,
+        .form-field textarea:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 2px;
+        }
+
+        .hp-field {
+            position: absolute;
+            left: -9999px;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .form-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .submit-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 2.875rem;
+            padding: 0.625rem 1.5rem;
+            border-radius: 9999px;
+            background-color: var(--surface-pill);
+            border: 1.5px solid rgba(91, 231, 255, 0.65);
+            color: var(--text-cream);
+            font-family: inherit;
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow:
+                0 0 14px rgba(91, 231, 255, 0.18),
+                inset 0 0 10px rgba(91, 231, 255, 0.1);
+            transition:
+                background-color 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                opacity 0.2s ease;
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            background-color: var(--surface-pill-hover);
+            border-color: var(--neon-cyan);
+            box-shadow:
+                0 0 22px var(--neon-cyan-glow),
+                0 0 36px var(--neon-orange-glow);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .submit-btn:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 3px;
+        }
+
+        .form-status {
+            font-size: 0.875rem;
+            line-height: 1.45;
+            min-height: 1.25rem;
+        }
+
+        .form-status--success {
+            color: var(--status-success);
+        }
+
+        .form-status--error {
+            color: var(--status-error);
+        }
+
+        .site-footer {
+            width: 100%;
+            max-width: 46rem;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem max(1.75rem, env(safe-area-inset-bottom));
+            border-top: 1px solid rgba(91, 231, 255, 0.14);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1.5rem;
+            font-size: 0.8125rem;
+            color: var(--text-subtle);
+        }
+
+        .footer-nav {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-link {
+            background: transparent;
+            border: 0;
+            padding: 0.25rem 0;
+            color: rgba(255, 248, 240, 0.62);
+            font-family: inherit;
+            font-size: 0.8125rem;
+            letter-spacing: 0.03em;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.2s ease, text-shadow 0.2s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--neon-cyan);
+            text-shadow: 0 0 8px var(--neon-cyan-glow);
+        }
+
+        .footer-link:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 3px;
+            border-radius: 4px;
+            color: var(--text-cream);
+        }
+
+        .cookie-banner[hidden] {
+            display: none;
+        }
+
+        .cookie-banner {
+            position: fixed;
+            left: 50%;
+            bottom: max(1rem, env(safe-area-inset-bottom));
+            transform: translateX(-50%);
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+            max-width: calc(100vw - 2rem);
+            padding: 0.5rem 0.625rem 0.5rem 1.125rem;
+            border-radius: 9999px;
+            background-color: var(--surface-pill);
+            border: 1px solid rgba(91, 231, 255, 0.28);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            box-shadow:
+                0 8px 28px rgba(0, 0, 0, 0.65),
+                0 0 14px rgba(91, 231, 255, 0.12);
+            animation: cookieFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .cookie-banner:focus {
+            outline: none;
+        }
+
+        .cookie-banner__text {
+            font-size: 0.8125rem;
+            line-height: 1.4;
+            color: rgba(255, 248, 240, 0.86);
+            white-space: nowrap;
+        }
+
+        .cookie-banner__actions {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-shrink: 0;
+        }
+
+        .cookie-btn {
+            min-height: 2.25rem;
+            padding: 0.375rem 0.875rem;
+            border-radius: 9999px;
+            font-family: inherit;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition:
+                background-color 0.2s ease,
+                border-color 0.2s ease,
+                color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .cookie-btn:focus-visible {
+            outline: 2px solid var(--neon-orange);
+            outline-offset: 2px;
+        }
+
+        .cookie-btn--decline {
+            background-color: transparent;
+            border: 1px solid rgba(255, 248, 240, 0.24);
+            color: rgba(255, 248, 240, 0.8);
+        }
+
+        .cookie-btn--decline:hover {
+            background-color: rgba(255, 248, 240, 0.06);
+            border-color: rgba(255, 248, 240, 0.52);
+            color: var(--text-cream);
+        }
+
+        .cookie-btn--accept {
+            background-color: rgba(91, 231, 255, 0.12);
+            border: 1px solid rgba(91, 231, 255, 0.55);
+            color: var(--text-cream);
+        }
+
+        .cookie-btn--accept:hover {
+            background-color: var(--surface-pill-hover);
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 14px rgba(91, 231, 255, 0.28);
+        }
+
+        @keyframes cookieFadeIn {
+            from {
+                opacity: 0;
+                transform: translate(-50%, 8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(-50%, 0);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-card {
+                padding: 1.125rem;
+            }
+
+            .cookie-banner {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.625rem;
+                width: calc(100vw - 2rem);
+                padding: 0.875rem 1rem;
+                border-radius: 1rem;
+                text-align: center;
+            }
+
+            .cookie-banner__text {
+                white-space: normal;
+            }
+
+            .cookie-banner__actions {
+                justify-content: center;
+            }
+
+            .cookie-btn {
+                flex: 1;
+                min-height: 2.5rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cookie-banner,
+            .cookie-btn,
+            .submit-btn,
+            .back-link,
+            .inline-link,
+            .footer-link {
+                animation: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="page-shell">
+        <header class="site-header">
+            <a href="../" class="back-link" aria-label="Back to The Saucy Shrimpherder home page">
+                <span aria-hidden="true">&larr;</span>
+                <span>shrimpherder.com</span>
+            </a>
+            <span class="brand-tag">The Saucy Shrimpherder</span>
+        </header>
+
+        <main id="main-content">
+            <article>
+                <h1 class="doc-title">Privacy Policy</h1>
+                <p class="doc-meta">Effective date: December 18, 2026</p>
+
+                <section class="policy-section" aria-labelledby="who-we-are">
+                    <h2 id="who-we-are">1. Who We Are</h2>
+                    <p>
+                        This website (<strong>shrimpherder.com</strong>) is operated by
+                        <strong>The Saucy Shrimpherder</strong> (Hungary, European Union). We respect your privacy
+                        and collect only the minimum data needed to operate this site and understand anonymous traffic
+                        when you choose to allow analytics.
+                    </p>
+                </section>
+
+                <section class="policy-section" aria-labelledby="data-collected">
+                    <h2 id="data-collected">2. Data We Collect and Why</h2>
+                    <ul>
+                        <li>
+                            <strong>Website hosting (GitHub Pages):</strong> This site is hosted on GitHub Pages.
+                            When you visit, GitHub may process standard technical request logs (such as your IP address,
+                            browser type, and timestamp) to deliver the site securely and prevent abuse. See
+                            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                                class="inline-link" target="_blank" rel="noopener noreferrer">GitHub's Privacy Statement</a>.
+                        </li>
+                        <li>
+                            <strong>Analytics cookies (Google Analytics 4, opt-in only):</strong> We use Google Analytics 4
+                            (<code>G-YG21FR3FP6</code>) with <strong>Google Consent Mode v2</strong>. By default,
+                            <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, and
+                            <code>ad_personalization</code> are all set to <code>denied</code>. Analytics cookies
+                            (<code>_ga</code>, <code>_ga_*</code>) are only set if you explicitly click
+                            <strong>Accept</strong>. We do not run advertising or personalization tracking.
+                        </li>
+                        <li>
+                            <strong>Consent preference storage:</strong> Your choice (<code>granted</code> or
+                            <code>denied</code>) is saved locally in your browser's <code>localStorage</code> under the
+                            key <code>shrimpherder_consent_v1</code> so we do not ask you on every visit.
+                        </li>
+                        <li>
+                            <strong>Contact form messages:</strong> If you send us a message using the form below, your
+                            name, email address, and message content are transmitted through our Google Cloud Function
+                            (hosted in the EU, <code>europe-west1</code>) and delivered to us by email. We use these
+                            details solely to reply to your inquiry and never sell or share them for marketing.
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="policy-section" aria-labelledby="external-services">
+                    <h2 id="external-services">3. Merch Shop &amp; External Links</h2>
+                    <p>
+                        This site links to our official merchandise store at
+                        <a href="https://merch.shrimpherder.com/" class="inline-link" target="_blank"
+                            rel="noopener noreferrer">merch.shrimpherder.com</a> (powered by Fourthwall) and to our
+                        social media profiles on Bluesky, Instagram, and YouTube. Those services operate independently
+                        under their own privacy policies and terms.
+                    </p>
+                </section>
+
+                <section class="policy-section" aria-labelledby="your-rights">
+                    <h2 id="your-rights">4. Your Rights &amp; Cookie Preferences</h2>
+                    <p>
+                        Under the EU General Data Protection Regulation (GDPR), you have the right to request access to,
+                        correction of, or deletion of personal data you have submitted to us, to restrict or object to
+                        processing, and to withdraw your analytics consent at any time. You also have the right to lodge
+                        a complaint with your local data protection authority (in Hungary:
+                        <a href="https://www.naih.hu/" class="inline-link" target="_blank"
+                            rel="noopener noreferrer">NAIH</a>).
+                    </p>
+                    <div class="consent-card" aria-label="Manage analytics cookie preferences">
+                        <p class="consent-card__status">
+                            Analytics cookies: <strong id="consent-status-label">Not set (denied by default)</strong>
+                        </p>
+                        <div class="consent-card__actions">
+                            <button type="button" class="cookie-btn cookie-btn--decline" id="inline-cookie-decline">Decline</button>
+                            <button type="button" class="cookie-btn cookie-btn--accept" id="inline-cookie-accept">Accept</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="policy-section" aria-labelledby="contact-heading">
+                    <h2 id="contact-heading">5. Contact Us</h2>
+                    <p>
+                        Have a question about this Privacy Policy or want to exercise your data rights? Send us a
+                        message using the form below and we will get back to you.
+                    </p>
+
+                    <div class="contact-card">
+                        <form id="privacy-contact-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="contact-name">Name</label>
+                                    <input type="text" id="contact-name" name="name" required autocomplete="name"
+                                        placeholder="Your name">
+                                </div>
+                                <div class="form-field">
+                                    <label for="contact-email">Email</label>
+                                    <input type="email" id="contact-email" name="email" required autocomplete="email"
+                                        placeholder="you@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-field" style="margin-top: 1rem;">
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" name="message" required minlength="10"
+                                    placeholder="How can we help with your privacy request?"></textarea>
+                            </div>
+
+                            <div class="hp-field" aria-hidden="true">
+                                <label for="contact-botcheck">Leave this field empty</label>
+                                <input type="checkbox" id="contact-botcheck" name="botcheck" tabindex="-1" autocomplete="off">
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="submit-btn" id="contact-submit">Send Message</button>
+                                <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </article>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <span>&copy; The Saucy Shrimpherder</span>
+        <nav class="footer-nav" aria-label="Footer links">
+            <a href="../" class="footer-link">Home</a>
+            <a href="https://merch.shrimpherder.com/" class="footer-link" target="_blank" rel="noopener noreferrer">Merch</a>
+            <button type="button" class="footer-link" id="cookie-trigger" aria-label="Cookie preferences">Cookies</button>
+        </nav>
+    </footer>
+
+    <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" tabindex="-1" hidden>
+        <p class="cookie-banner__text">We use analytics cookies to understand site traffic.</p>
+        <div class="cookie-banner__actions">
+            <button type="button" class="cookie-btn cookie-btn--decline" id="cookie-decline">Decline</button>
+            <button type="button" class="cookie-btn cookie-btn--accept" id="cookie-accept">Accept</button>
+        </div>
+    </aside>
+
+    <!-- Google Consent Mode v2 (default denied) & Google tag (gtag.js) -->
+    <script>
+        (function () {
+            var CONSENT_KEY = 'shrimpherder_consent_v1';
+            var CONTACT_ENDPOINT = 'https://europe-west1-global-sign-160507.cloudfunctions.net/contactForm';
+
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function () { window.dataLayer.push(arguments); };
+
+            function readConsent() {
+                try {
+                    var value = window.localStorage.getItem(CONSENT_KEY);
+                    return value === 'granted' || value === 'denied' ? value : null;
+                } catch (_) {
+                    return null;
+                }
+            }
+
+            function writeConsent(value) {
+                try {
+                    window.localStorage.setItem(CONSENT_KEY, value);
+                } catch (_) {
+                    // Storage may be unavailable in strict private browsing modes.
+                }
+            }
+
+            function clearAnalyticsCookies() {
+                var hostParts = window.location.hostname.split('.');
+                var domains = [''];
+                if (hostParts.length >= 2) {
+                    domains.push(window.location.hostname);
+                    domains.push('.' + hostParts.slice(-2).join('.'));
+                }
+
+                document.cookie.split(';').forEach(function (entry) {
+                    var name = entry.split('=')[0].trim();
+                    if (name === '_ga' || name.indexOf('_ga_') === 0) {
+                        domains.forEach(function (domain) {
+                            var domainAttr = domain ? '; domain=' + domain : '';
+                            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + domainAttr + '; SameSite=Lax';
+                        });
+                    }
+                });
+            }
+
+            window.gtag('consent', 'default', {
+                analytics_storage: 'denied',
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                ad_personalization: 'denied',
+                wait_for_update: 500
+            });
+
+            var savedConsent = readConsent();
+            if (savedConsent === 'granted') {
+                window.gtag('consent', 'update', {
+                    analytics_storage: 'granted'
+                });
+            }
+
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-YG21FR3FP6');
+
+            var banner = document.getElementById('cookie-banner');
+            var trigger = document.getElementById('cookie-trigger');
+            var acceptBtn = document.getElementById('cookie-accept');
+            var declineBtn = document.getElementById('cookie-decline');
+            var inlineAcceptBtn = document.getElementById('inline-cookie-accept');
+            var inlineDeclineBtn = document.getElementById('inline-cookie-decline');
+            var statusLabel = document.getElementById('consent-status-label');
+            var reopenedFromTrigger = false;
+
+            function updateStatusLabel(value) {
+                if (value === 'granted') {
+                    statusLabel.textContent = 'Accepted';
+                } else if (value === 'denied') {
+                    statusLabel.textContent = 'Declined';
+                } else {
+                    statusLabel.textContent = 'Not set (denied by default)';
+                }
+            }
+
+            function showBanner(fromTrigger) {
+                reopenedFromTrigger = Boolean(fromTrigger);
+                banner.hidden = false;
+                if (reopenedFromTrigger) {
+                    banner.focus();
+                }
+            }
+
+            function hideBanner() {
+                banner.hidden = true;
+                if (reopenedFromTrigger) {
+                    trigger.focus();
+                    reopenedFromTrigger = false;
+                }
+            }
+
+            function grantConsent() {
+                writeConsent('granted');
+                window.gtag('consent', 'update', {
+                    analytics_storage: 'granted'
+                });
+                updateStatusLabel('granted');
+                hideBanner();
+            }
+
+            function denyConsent() {
+                writeConsent('denied');
+                window.gtag('consent', 'update', {
+                    analytics_storage: 'denied'
+                });
+                clearAnalyticsCookies();
+                updateStatusLabel('denied');
+                hideBanner();
+            }
+
+            acceptBtn.addEventListener('click', grantConsent);
+            declineBtn.addEventListener('click', denyConsent);
+            inlineAcceptBtn.addEventListener('click', grantConsent);
+            inlineDeclineBtn.addEventListener('click', denyConsent);
+            trigger.addEventListener('click', function () {
+                showBanner(true);
+            });
+
+            updateStatusLabel(savedConsent);
+            if (savedConsent === null) {
+                showBanner(false);
+            }
+
+            // Contact form submission
+            var form = document.getElementById('privacy-contact-form');
+            var nameInput = document.getElementById('contact-name');
+            var emailInput = document.getElementById('contact-email');
+            var messageInput = document.getElementById('contact-message');
+            var botcheckInput = document.getElementById('contact-botcheck');
+            var submitBtn = document.getElementById('contact-submit');
+            var formStatus = document.getElementById('contact-status');
+
+            function setFormStatus(text, type) {
+                formStatus.textContent = text;
+                formStatus.className = 'form-status' + (type ? ' form-status--' + type : '');
+            }
+
+            form.addEventListener('submit', async function (event) {
+                event.preventDefault();
+
+                var name = nameInput.value.trim();
+                var email = emailInput.value.trim();
+                var message = messageInput.value.trim();
+
+                if (!name || !email || !message) {
+                    setFormStatus('Please fill in your name, email address, and message.', 'error');
+                    if (!name) nameInput.focus();
+                    else if (!email) emailInput.focus();
+                    else messageInput.focus();
+                    return;
+                }
+
+                if (!emailInput.checkValidity()) {
+                    setFormStatus('Please enter a valid email address.', 'error');
+                    emailInput.focus();
+                    return;
+                }
+
+                if (message.length < 10) {
+                    setFormStatus('Please enter a message of at least 10 characters.', 'error');
+                    messageInput.focus();
+                    return;
+                }
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+                setFormStatus('', '');
+
+                try {
+                    var response = await fetch(CONTACT_ENDPOINT, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            site: 'The Saucy Shrimpherder',
+                            subject: 'Privacy Inquiry',
+                            name: name,
+                            email: email,
+                            message: message,
+                            botcheck: Boolean(botcheckInput.checked)
+                        })
+                    });
+
+                    var data = null;
+                    try {
+                        data = await response.json();
+                    } catch (_) {
+                        // Non-JSON response fallback handled below.
+                    }
+
+                    if (response.ok && data && data.success) {
+                        form.reset();
+                        setFormStatus('Thank you! Your message has been sent.', 'success');
+                    } else {
+                        var errorMsg = (data && data.error) ? data.error : 'Unable to send your message right now. Please try again later.';
+                        setFormStatus(errorMsg, 'error');
+                    }
+                } catch (_) {
+                    setFormStatus('Network error. Please check your connection and try again.', 'error');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Send Message';
+                }
+            });
+        })();
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YG21FR3FP6"></script>
+</body>
+
+</html>

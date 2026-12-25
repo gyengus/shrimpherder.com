@@ -82,49 +82,71 @@
             width: 100%;
             max-width: 46rem;
             margin: 0 auto;
-            padding: 2rem 1.25rem 5rem;
+            padding: 2.25rem 1.25rem 5rem;
             flex: 1;
         }
 
         .site-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            padding-bottom: 1.5rem;
-            margin-bottom: 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(91, 231, 255, 0.16);
         }
 
-        .back-link {
+        .site-header__inner {
+            width: 100%;
+            max-width: 46rem;
+            margin: 0 auto;
+            padding: 0.75rem 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 1rem;
+        }
+
+        .brand-link {
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
-            color: var(--neon-cyan);
-            font-size: 0.875rem;
-            font-weight: 600;
-            letter-spacing: 0.04em;
+            gap: 0.625rem;
+            color: var(--text-cream);
             text-decoration: none;
+            border-radius: 6px;
             transition: color 0.2s ease, text-shadow 0.2s ease;
         }
 
-        .back-link:hover {
-            color: var(--text-cream);
+        .brand-link:hover {
+            color: var(--neon-cyan);
             text-shadow: 0 0 10px var(--neon-cyan-glow);
         }
 
-        .back-link:focus-visible {
+        .brand-link:focus-visible {
             outline: 2px solid var(--neon-orange);
             outline-offset: 4px;
-            border-radius: 4px;
         }
 
-        .brand-tag {
-            font-size: 0.75rem;
+        .brand-link__logo {
+            width: 2rem;
+            height: 2rem;
+            object-fit: contain;
+            display: block;
+            flex-shrink: 0;
+            filter: drop-shadow(0 0 6px var(--neon-orange-glow));
+            transition: filter 0.2s ease;
+        }
+
+        .brand-link:hover .brand-link__logo {
+            filter: drop-shadow(0 0 10px var(--neon-cyan-glow));
+        }
+
+        .brand-link__name {
+            font-size: 0.9375rem;
             font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--text-subtle);
+            letter-spacing: 0.04em;
+            line-height: 1.2;
         }
 
         .doc-title {
@@ -144,6 +166,7 @@
 
         .policy-section {
             margin-bottom: 2.25rem;
+            scroll-margin-top: 5rem;
         }
 
         .policy-section h2 {
@@ -565,7 +588,8 @@
             .cookie-banner,
             .cookie-btn,
             .submit-btn,
-            .back-link,
+            .brand-link,
+            .brand-link__logo,
             .inline-link,
             .footer-link {
                 animation: none;
@@ -578,14 +602,16 @@
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="page-shell">
-        <header class="site-header">
-            <a href="../" class="back-link" aria-label="Back to The Saucy Shrimpherder home page">
-                <span aria-hidden="true">&larr;</span>
-                <span>shrimpherder.com</span>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a href="../" class="brand-link" aria-label="The Saucy Shrimpherder – Home">
+                <img src="../android-chrome-192x192.png" alt="" class="brand-link__logo" width="32" height="32" decoding="async">
+                <span class="brand-link__name">The Saucy Shrimpherder</span>
             </a>
-            <span class="brand-tag">The Saucy Shrimpherder</span>
-        </header>
+        </div>
+    </header>
+
+    <div class="page-shell">
 
         <main id="main-content">
             <article>
@@ -666,7 +692,7 @@
                     </div>
                 </section>
 
-                <section class="policy-section" aria-labelledby="contact-heading">
+                <section id="contact" class="policy-section" aria-labelledby="contact-heading">
                     <h2 id="contact-heading">5. Contact Us</h2>
                     <p>
                         Have a question about this Privacy Policy or want to exercise your data rights? Send us a
@@ -715,6 +741,7 @@
         <nav class="footer-nav" aria-label="Footer links">
             <a href="../" class="footer-link">Home</a>
             <a href="https://merch.shrimpherder.com/" class="footer-link" target="_blank" rel="noopener noreferrer">Merch</a>
+            <a href="#contact" class="footer-link">Contact</a>
             <button type="button" class="footer-link" id="cookie-trigger" aria-label="Cookie preferences">Cookies</button>
         </nav>
     </footer>
